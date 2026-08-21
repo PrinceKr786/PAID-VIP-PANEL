@@ -23,11 +23,11 @@
       ".write": "auth != null"
     },
     "ActiveUserKeys": {
-      ".read": "auth != null",
-      ".write": "auth != null",
+      ".read": true,
+      ".write": true,
       "$key": {
         ".read": true,
-        ".write": "auth != null",
+        ".write": true,
         "boundDevices": {
           ".write": true
         }

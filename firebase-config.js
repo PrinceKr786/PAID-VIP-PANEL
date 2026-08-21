@@ -4,14 +4,14 @@ import { getDatabase } from "firebase/database";
 import { getAuth } from "firebase/auth";
 
 const firebaseConfig = {
-    apiKey: "AIzaSyBKOQcE3-zdgI-cjNl8rlyv0bTeQouG2QQ",
-    authDomain: "akash-thakur-ff.firebaseapp.com",
-    databaseURL: "https://akash-thakur-ff-default-rtdb.firebaseio.com",
-    projectId: "akash-thakur-ff",
-    storageBucket: "akash-thakur-ff.firebasestorage.app",
-    messagingSenderId: "242211314769",
-    appId: "1:242211314769:web:5a6b982e5cff8c9c4aec70",
-    measurementId: "G-PJFMERJ3E1"
+    apiKey: "AIzaSyDY84qZO0oOVzCOmaMZSPXx8j7KOhms4To",
+    authDomain: "paid-vip-panel-313fc.firebaseapp.com",
+    databaseURL: "https://paid-vip-panel-313fc-default-rtdb.firebaseio.com",
+    projectId: "paid-vip-panel-313fc",
+    storageBucket: "paid-vip-panel-313fc.firebasestorage.app",
+    messagingSenderId: "100532304572",
+    appId: "1:100532304572:web:e072b87e2d3863fbb52eb9",
+    measurementId: "G-FZNFLWKEVE"
 };
 
 const app = initializeApp(firebaseConfig);

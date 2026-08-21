@@ -35,16 +35,16 @@ Premium admin panel for the PAID VIP PANEL modding/tools app. Manage keys, float
 
 ## Firebase Setup
 
-1. Create a Firebase project: **akash-thakur-ff**
+1. Create a Firebase project: **paid-vip-panel-313fc**
 2. **Authentication → Sign-in method → Email/Password → Enable**
 3. **Authentication → Users → Add user** (add the admin email + password)
 4. **Realtime Database → Create Database** (start in test mode, then set rules below)
 5. Update **firebase-config.js** with your project values if they change:
 
 ```js
-apiKey: "AIzaSyBKOQcE3-zdgI-cjNl8rlyv0bTeQouG2QQ",
-databaseURL: "https://akash-thakur-ff-default-rtdb.firebaseio.com",
-projectId: "akash-thakur-ff"
+apiKey: "AIzaSyDY84qZO0oOVzCOmaMZSPXx8j7KOhms4To",
+databaseURL: "https://paid-vip-panel-313fc-default-rtdb.firebaseio.com",
+projectId: "paid-vip-panel-313fc"
 ```
 
 6. **Realtime Database → Rules** — paste the full contents of `rules.json` and click **Publish**.

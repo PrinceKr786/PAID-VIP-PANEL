@@ -905,7 +905,7 @@
                 <div>
                     <label>Key</label>
                     <div style="display:flex; gap:8px;">
-                        <input type="text" id="keyInput" placeholder="e.g. CM-XXXXXX">
+                        <input type="text" id="keyInput" placeholder="e.g. VIP-XXXXXX">
                         <button class="btn btn-small" type="button" onclick="randomKey()" title="Generate random key"><svg class="svg-ic" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg></button>
                     </div>
                 </div>
@@ -1460,7 +1460,7 @@
 
         function randomKey() {
             const chars = "ABCDEFGHJKLMNPQRSTUVWXYZ0123456789";
-            let s = "CM-";
+            let s = "VIP-";
             for (let i = 0; i < 6; i++) s += chars.charAt(Math.floor(Math.random() * chars.length));
             document.getElementById("keyInput").value = s;
         }
